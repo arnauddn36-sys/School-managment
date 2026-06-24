@@ -10,7 +10,6 @@ import{listStudents} from "./services/studentService.js";
 //cette fonction est pour mettre à jour un étudiant par son id
 import{updateStudent} from "./services/studentService.js";
 
-
 //cette fonction est pour ajouter un enseignant
 import {addTeacher} from "./services/teacherService.js";
 //cette fonction est pour rechercher un enseignant 
