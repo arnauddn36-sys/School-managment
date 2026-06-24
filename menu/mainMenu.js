@@ -188,7 +188,7 @@ TEACHER
     return handleTeacherMenu(choice, user);
 }
 
-
+//
 // gestion menu enseignants
 async function handleTeacherMenu(choice, user) {
 
